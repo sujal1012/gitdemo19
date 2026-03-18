@@ -1,0 +1,16 @@
+ name: Publish GitHub Action Example
+ on:
+   push:
+     branches: [main]
+ jobs:
+   demo:
+     runs-on: ubuntu-latest
+     steps:
+     - name: Checkout respository
+       run: echo "test.java"
+
+
+
+
+
+
